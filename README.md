@@ -10,3 +10,15 @@ Go to the **Releases** section to download:
 
 ## Main project
 The development repository is maintained separately.
+
+Download ChatTranslatorAI
+
+Latest release:
+
+ChatTranslatorAI.exe
+Available files
+
+    Windows Installer — recommended for most users
+    Portable ZIP — portable version without full installation
+
+    https://github.com/applubrisider/ChatTranslator-Releases/releases/tag/v2.0.2
